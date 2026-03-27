@@ -2,14 +2,14 @@
 
 A production-quality Android mobile app that transforms user photos into 5 unique artistic clipart styles using AI.
 
-## 🎨 Features
+## Features
 
 - **Multiple Artistic Styles**: Generate 5 different clipart versions:
-  - 🎨 Cartoon (Pixar-style with bold outlines)
-  - ✨ Anime (Studio Ghibli inspired)
-  - 🎮 Pixel Art (16-bit retro gaming)
-  - ✏️ Sketch (Hand-drawn pencil art)
-  - 🎭 Flat (Modern vector illustration)
+  -  Cartoon (Pixar-style with bold outlines)
+  -  Anime (Studio Ghibli inspired)
+  -  Pixel Art (16-bit retro gaming)
+  -  Sketch (Hand-drawn pencil art)
+  -  Flat (Modern vector illustration)
 
 - **Smart Image Upload**:
   - Camera capture
@@ -60,7 +60,7 @@ A production-quality Android mobile app that transforms user photos into 5 uniqu
     └── generate-clipart/
 ```
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **Framework**: React Native (Expo SDK 52)
@@ -88,7 +88,7 @@ A production-quality Android mobile app that transforms user photos into 5 uniqu
   - Image size: 2K
   - No API keys required (managed by platform)
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 - Node.js 18+
@@ -121,10 +121,10 @@ npx expo start
 ### Backend Setup (Already Configured)
 
 The backend is pre-configured with:
-- ✅ Storage bucket: `clipart-images` (public read)
-- ✅ Database table: `clipart_images`
-- ✅ Edge Function: `generate-clipart`
-- ✅ OnSpace AI integration
+-  Storage bucket: `clipart-images` (public read)
+-  Database table: `clipart_images`
+-  Edge Function: `generate-clipart`
+-  OnSpace AI integration
 
 No manual backend setup required.
 
@@ -142,7 +142,7 @@ npm install -g eas-cli
 eas build --platform android --profile preview
 ```
 
-## 📱 App Usage Flow
+##  App Usage Flow
 
 1. **Upload Image**
    - Take photo with camera OR
@@ -164,7 +164,16 @@ eas build --platform android --profile preview
    - Tap **Share** to open share sheet
    - Try another image anytime
 
-## 🎯 Performance Optimizations
+## Video Recording
+
+
+
+
+
+https://github.com/user-attachments/assets/34dbe77f-e697-44cd-824c-58d6da7cd5a8
+
+
+##  Performance Optimizations
 
 - **Image Compression**: Auto-resize to max 2048px before upload
 - **Parallel Generation**: All 5 styles generated simultaneously
@@ -172,7 +181,7 @@ eas build --platform android --profile preview
 - **Progress Feedback**: Smooth skeleton loaders and progress bar
 - **Error Handling**: Graceful fallbacks for failed generations
 
-## 🔒 Security Features
+## Security Features
 
 - ✅ No API keys exposed in frontend
 - ✅ Backend proxy via Edge Functions
@@ -180,7 +189,7 @@ eas build --platform android --profile preview
 - ✅ Public storage with signed uploads
 - ✅ Input validation and sanitization
 
-## 🎨 Design System
+##  Design System
 
 ### Color Palette
 - **Primary**: #8B5CF6 (Purple)
@@ -199,7 +208,7 @@ eas build --platform android --profile preview
 - Padding: 16-24px
 - Gaps: 8-16px
 
-## 📊 API Reference
+##  API Reference
 
 ### Edge Function: `generate-clipart`
 
@@ -229,7 +238,7 @@ eas build --platform android --profile preview
 }
 ```
 
-## 🧪 Testing Checklist
+##  Testing Checklist
 
 - [x] Camera capture works
 - [x] Gallery selection works
@@ -244,45 +253,45 @@ eas build --platform android --profile preview
 - [x] Loading states visible
 - [x] Responsive on different screen sizes
 
-## 🐛 Known Limitations
+##  Known Limitations
 
 - **Web Preview**: Camera/Gallery/MediaLibrary features don't work in OnSpace web preview. Must test on real device or APK.
 - **iOS**: Full functionality available on iOS, but assignment requires Android APK.
 - **Generation Time**: Each style takes ~5-15 seconds depending on AI service load.
 - **Image Size**: Maximum 2048px per dimension to prevent timeout.
 
-## 📝 Technical Decisions & Tradeoffs
+##  Technical Decisions & Tradeoffs
 
 ### Why OnSpace AI instead of Replicate/Stability AI?
-- ✅ No API key management required
-- ✅ Built-in cost optimization
-- ✅ Faster integration (no backend auth needed)
-- ✅ Professional quality results
-- ❌ Less control over specific models
+- No API key management required
+-  Built-in cost optimization
+-  Faster integration (no backend auth needed)
+-  Professional quality results
+-  Less control over specific models
 
 ### Why Batch Generation?
-- ✅ Better UX (show all options immediately)
-- ✅ Faster perceived performance (parallel requests)
-- ✅ Reduced user friction (no style selection needed)
-- ❌ Higher initial wait time vs sequential
+-  Better UX (show all options immediately)
+-  Faster perceived performance (parallel requests)
+-  Reduced user friction (no style selection needed)
+-  Higher initial wait time vs sequential
 
 ### Why Expo instead of Native Android?
-- ✅ Faster development (72-hour constraint)
-- ✅ Cross-platform ready (bonus)
-- ✅ Rich ecosystem (image picker, sharing, etc.)
-- ❌ Slightly larger APK size
+-  Faster development (72-hour constraint)
+-  Cross-platform ready (bonus)
+-  Rich ecosystem (image picker, sharing, etc.)
+-  Slightly larger APK size
 
 ### Why Carousel instead of Grid?
-- ✅ Immersive full-screen comparison
-- ✅ Focus on one style at a time
-- ✅ Better for detailed artwork viewing
-- ❌ Takes more swipes to see all results
+-  Immersive full-screen comparison
+-  Focus on one style at a time
+-  Better for detailed artwork viewing
+-  Takes more swipes to see all results
 
-## 📄 License
+## License
 
 This project was built as an assignment for demonstration purposes.
 
-## 👨‍💻 Developer Notes
+##  Developer Notes
 
 **Time Spent**: ~6 hours
 - Architecture & setup: 1 hour
